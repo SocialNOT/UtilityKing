@@ -4,8 +4,6 @@
 import { useEffect } from 'react';
 import type { Metadata } from 'next';
 import './globals.css';
-import '@/styles/theme-solar-neon.css';
-import '@/styles/theme-aqua-tech.css';
 import { Toaster } from '@/components/ui/toaster';
 import { cn } from '@/lib/utils';
 import { ScrollProgressBar } from '@/components/layout/scroll-progress-bar';
@@ -14,7 +12,7 @@ import { ThemeProvider } from '@/components/shared/theme-provider';
 import { SpeedInsights } from "@vercel/speed-insights/next"
 import { Analytics } from '@vercel/analytics/react';
 import { FirebaseClientProvider } from '@/firebase';
-import { fontBody, fontHeadline, fontCode } from '@/app/fonts';
+
 
 // Metadata is defined here for reference but will not be exported from a client component.
 // Next.js will use metadata from the nearest server component parent.
@@ -82,12 +80,8 @@ export default function RootLayout({
       <head>
         <title>UtilityKing</title>
         <meta name="description" content="AI-powered utility comparisons to help you save." />
-        <noscript>
-          <link rel="stylesheet" href="/styles/theme-solar-neon.css" />
-          <link rel="stylesheet" href="/styles/theme-aqua-tech.css" />
-        </noscript>
       </head>
-      <body className={cn('antialiased', fontBody.variable, fontHeadline.variable, fontCode.variable)}>
+      <body className={cn('antialiased font-body')}>
         <FirebaseClientProvider>
           <ThemeProvider
             attribute="class"
