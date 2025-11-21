@@ -82,10 +82,10 @@ export default function RootLayout({
       <head>
         <title>UtilityKing</title>
         <meta name="description" content="AI-powered utility comparisons to help you save." />
-        <link rel="preload" href="/styles/theme-solar-neon.css" as="style" />
-        <link rel="preload" href="/styles/theme-aqua-tech.css" as="style" />
-        <link rel="stylesheet" href="/styles/theme-solar-neon.css" media="print" onLoad={(e) => (e.currentTarget.media = 'all')} />
-        <link rel="stylesheet" href="/styles/theme-aqua-tech.css" media="print" onLoad={(e) => (e.currentTarget.media = 'all')} />
+        <noscript>
+          <link rel="stylesheet" href="/styles/theme-solar-neon.css" />
+          <link rel="stylesheet" href="/styles/theme-aqua-tech.css" />
+        </noscript>
       </head>
       <body className={cn('antialiased', fontBody.variable, fontHeadline.variable, fontCode.variable)}>
         <FirebaseClientProvider>
