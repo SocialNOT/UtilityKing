@@ -120,7 +120,7 @@ const TestimonialCard = ({ testimonial }: { testimonial: typeof testimonials[0] 
               <motion.div
                  variants={{ hover: { scale: 1.1 } }}
               >
-                <Avatar>
+                <Avatar className="h-10 w-10">
                   <AvatarImage 
                     src={testimonial.avatar.imageUrl} 
                     alt={testimonial.name} 

@@ -13,7 +13,6 @@ import { SpeedInsights } from "@vercel/speed-insights/next"
 import { Analytics } from '@vercel/analytics/react';
 import { FirebaseClientProvider } from '@/firebase';
 
-
 // Metadata is defined here for reference but will not be exported from a client component.
 // Next.js will use metadata from the nearest server component parent.
 const metadata: Metadata = {
@@ -61,7 +60,7 @@ function VapiWidgetLoader() {
       };
 
       document.head.appendChild(script);
-    }, 2000); 
+    }, 5000); 
 
     return () => clearTimeout(timer);
   }, []);
@@ -81,12 +80,15 @@ export default function RootLayout({
         <title>UtilityKing</title>
         <meta name="description" content="AI-powered utility comparisons to help you save." />
       </head>
-      <body className={cn('antialiased font-body')}>
+      <body className={cn(
+          'antialiased font-body'
+        )}>
         <FirebaseClientProvider>
           <ThemeProvider
             attribute="class"
             defaultTheme="theme-arctic"
-            themes={['theme-arctic', 'theme-solar-neon', 'theme-aqua-tech']}
+            enableSystem={false}
+            disableTransitionOnChange
           >
             <ScrollProgressBar />
             {children}

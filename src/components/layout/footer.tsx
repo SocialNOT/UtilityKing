@@ -45,13 +45,13 @@ export default function Footer({ id }: FooterProps) {
               AI-powered utility comparisons to help you save time and money.
             </p>
             <div className="flex justify-center space-x-6">
-              <motion.a href="#" whileHover={{ scale: 1.1, y: -2 }} className="text-muted-foreground transition-colors hover:text-primary">
+              <motion.a href="#" whileHover={{ scale: 1.1, y: -2 }} className="text-muted-foreground transition-colors hover:text-primary" aria-label="Facebook">
                 <Facebook className="h-6 w-6" />
               </motion.a>
-              <motion.a href="#" whileHover={{ scale: 1.1, y: -2 }} className="text-muted-foreground transition-colors hover:text-primary">
+              <motion.a href="#" whileHover={{ scale: 1.1, y: -2 }} className="text-muted-foreground transition-colors hover:text-primary" aria-label="Twitter">
                 <Twitter className="h-6 w-6" />
               </motion.a>
-              <motion.a href="#" whileHover={{ scale: 1.1, y: -2 }} className="text-muted-foreground transition-colors hover:text-primary">
+              <motion.a href="#" whileHover={{ scale: 1.1, y: -2 }} className="text-muted-foreground transition-colors hover:text-primary" aria-label="LinkedIn">
                 <Linkedin className="h-6 w-6" />
               </motion.a>
             </div>

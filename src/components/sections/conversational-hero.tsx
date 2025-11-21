@@ -13,7 +13,6 @@ import { Input } from '@/components/ui/input';
 import { Form, FormControl, FormField, FormItem, FormMessage } from '@/components/ui/form';
 import { useToast } from '@/hooks/use-toast';
 import Link from 'next/link';
-import EnergyGridBackground from '../shared/energy-grid-background';
 import { cn } from '@/lib/utils';
 
 type ConversationalHeroProps = {
@@ -161,7 +160,7 @@ export default function ConversationalHero({ id }: ConversationalHeroProps) {
 
   return (
     <section id={id} className="relative flex h-[90vh] min-h-[700px] items-center justify-center overflow-hidden">
-      <EnergyGridBackground />
+      <div className="absolute inset-0 bg-gradient-to-b from-primary/10 to-background" />
       <div className="absolute inset-0 z-[-1] bg-gradient-to-t from-background via-background/80 to-transparent" />
       
       <div className="container relative z-10 mx-auto px-4 text-center">

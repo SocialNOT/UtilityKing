@@ -52,21 +52,21 @@
     {
       "id": "avatar-1",
       "description": "Professional headshot of a smiling woman in her 30s, with a clean, out-of-focus background.",
-      "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzbWlsaW5nJTIwd29tYW58ZW58MHx8fHwxNzYzMDA4MTM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?fit=facearea&facepad=2&w=40&h=40&q=90",
       "imageHint": "smiling woman",
       "blurDataURL": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAACCAYAAAB/8SoiAAAAAXNSR0IArs4c6QAAABZJREFUGFdjZGD4z8DAwMDw/x8ABYECYAEA8kMG+4cAAAAASUVORK5CYII="
     },
     {
       "id": "avatar-2",
       "description": "Headshot of a friendly-looking man in his 40s wearing glasses, in a professional setting.",
-      "imageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYW4lMjBnbGFzc2VzfGVufDB8fHx8MTc2MjkzNjY5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?fit=facearea&facepad=2&w=40&h=40&q=90",
       "imageHint": "man glasses",
       "blurDataURL": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAACCAYAAAB/8SoiAAAAAXNSR0IArs4c6QAAABZJREFUGFdjZGD4z8DAwMDw/x8ABYECYAEA8kMG+4cAAAAASUVORK5CYII="
     },
     {
       "id": "avatar-3",
       "description": "Candid portrait of a young, happy woman with natural curly hair, smiling warmly.",
-      "imageUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjdXJseSUyMGhhaXJ8ZW58MHx8fHwxNzYzMDEzNTA4fDA&ixlibrb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?fit=facearea&facepad=2&w=40&h=40&q=90",
       "imageHint": "curly hair",
       "blurDataURL": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAACCAYAAAB/8SoiAAAAAXNSR0IArs4c6QAAABZJREFUGFdjZGD4z8DAwMDw/x8ABYECYAEA8kMG+4cAAAAASUVORK5CYII="
     }

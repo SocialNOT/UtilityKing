@@ -136,7 +136,7 @@ export default function Header({ sections }: HeaderProps) {
             <div className="md:hidden">
               <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
                 <SheetTrigger asChild>
-                  <Button variant="ghost" size="icon">
+                  <Button variant="ghost" size="icon" aria-label="Toggle menu">
                     <Menu className="h-6 w-6" />
                   </Button>
                 </SheetTrigger>
