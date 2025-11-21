@@ -4,61 +4,71 @@
       "id": "hero-background",
       "description": "Abstract network of glowing blue and purple nodes and lines on a dark background, representing an energy grid or data network.",
       "imageUrl": "https://images.unsplash.com/photo-1533613220915-609f661a6fe1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhYnN0cmFjdCUyMG5ldHdvcmt8ZW58MHx8fHwxNzYzMDM1NTMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "abstract network"
+      "imageHint": "abstract network",
+      "blurDataURL": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAACCAYAAAB/8SoiAAAAAXNSR0IArs4c6QAAABZJREFUGFdjrFj1zMABIMwEFgYQYgYA24UHGt0s/uUAAAAASUVORK5CYII="
     },
     {
       "id": "cta-banner-1",
       "description": "Abstract vibrant blue and teal light trails creating a sense of energy and motion.",
       "imageUrl": "https://images.unsplash.com/photo-1535223289827-42f1e9919769?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGVuZXJneXxlbnwwfHx8fDE3NjI5MzkyMDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "abstract energy"
+      "imageHint": "abstract energy",
+      "blurDataURL": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAACCAYAAAB/8SoiAAAAAXNSR0IArs4c6QAAABVJREFUGFdjZGRiZqAEMFGQADsAEwEA/9kG+8sAAAAASUVORK5CYII="
     },
     {
       "id": "cta-banner-2",
       "description": "Close-up of glowing blue fiber optic cables against a dark background, symbolizing data and technology.",
       "imageUrl": "https://images.unsplash.com/photo-1587135304383-a71994052994?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmaWJlciUyMG9wdGljc3xlbnwwfHx8fDE3NjI5NjcwNDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "fiber optics"
+      "imageHint": "fiber optics",
+      "blurDataURL": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAACCAYAAAB/8SoiAAAAAXNSR0IArs4c6QAAABZJREFUGFdjfP/h8zMABMGEgMIIBBgCALfWH1k1p1XbAAAAAElFTkSuQmCC"
     },
     {
       "id": "blog-post-1",
       "description": "A sleek, modern desk with a laptop displaying financial charts, a notebook, and a calculator, representing financial planning and savings.",
       "imageUrl": "https://images.unsplash.com/photo-1554224155-1696413565d3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYWxjdWxhdGluZyUyMGJpbGxzfGVufDB8fHx8MTc2MzAyNTc2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "calculating bills"
+      "imageHint": "calculating bills",
+      "blurDataURL": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAACCAYAAAB/8SoiAAAAAXNSR0IArs4c6QAAABZJREFUGFdjZGD4z8DAwMDw/x8ABYECYAEA8kMG+4cAAAAASUVORK5CYII="
     },
     {
       "id": "blog-post-2",
       "description": "A minimalist white Wi-Fi router with a glowing blue light, placed in a modern, clean home environment.",
       "imageUrl": "https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=764&q=80",
-      "imageHint": "wifi router"
+      "imageHint": "wifi router",
+      "blurDataURL": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAACCAYAAAB/8SoiAAAAAXNSR0IArs_4c6QAAABZJREFUGFdjZGD4z8DAwMDw/x8ABYECYAEA8kMG+4cAAAAASUVORK5CYII="
     },
     {
       "id": "blog-post-3",
       "description": "A close-up of a digital smart meter display showing energy consumption data with glowing numbers.",
       "imageUrl": "https://images.unsplash.com/photo-1620714223084-8fcacc6dfd8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzbWFydCUyMG1ldGVyfGVufDB8fHx8MTc2MzAyNTc2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "smart meter"
+      "imageHint": "smart meter",
+      "blurDataURL": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAACCAYAAAB/8SoiAAAAAXNSR0IArs4c6QAAABZJREFUGFdjZGD4z8DAwMDw/x8ABYECYAEA8kMG+4cAAAAASUVORK5CYII="
     },
     {
       "id": "about-team",
       "description": "A diverse team of professionals collaborating around a table in a bright, modern office with a city view.",
       "imageUrl": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkaXZlcnNlJTIwdGVhbXxlbnwwfHx8fDE3NjI5ODk1OTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "diverse team"
+      "imageHint": "diverse team",
+      "blurDataURL": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAACCAYAAAB/8SoiAAAAAXNSR0IArs4c6QAAABZJREFUGFdjZGD4z8DAwMDw/x8ABYECYAEA8kMG+4cAAAAASUVORK5CYII="
     },
     {
       "id": "avatar-1",
       "description": "Professional headshot of a smiling woman in her 30s, with a clean, out-of-focus background.",
       "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzbWlsaW5nJTIwd29tYW58ZW58MHx8fHwxNzYzMDA4MTM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "smiling woman"
+      "imageHint": "smiling woman",
+      "blurDataURL": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAACCAYAAAB/8SoiAAAAAXNSR0IArs4c6QAAABZJREFUGFdjZGD4z8DAwMDw/x8ABYECYAEA8kMG+4cAAAAASUVORK5CYII="
     },
     {
       "id": "avatar-2",
       "description": "Headshot of a friendly-looking man in his 40s wearing glasses, in a professional setting.",
       "imageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYW4lMjBnbGFzc2VzfGVufDB8fHx8MTc2MjkzNjY5NXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "man glasses"
+      "imageHint": "man glasses",
+      "blurDataURL": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAACCAYAAAB/8SoiAAAAAXNSR0IArs4c6QAAABZJREFUGFdjZGD4z8DAwMDw/x8ABYECYAEA8kMG+4cAAAAASUVORK5CYII="
     },
     {
       "id": "avatar-3",
       "description": "Candid portrait of a young, happy woman with natural curly hair, smiling warmly.",
-      "imageUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjdXJseSUyMGhhaXJ8ZW58MHx8fHwxNzYzMDEzNTA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "curly hair"
+      "imageUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjdXJseSUyMGhhaXJ8ZW58MHx8fHwxNzYzMDEzNTA4fDA&ixlibrb-4.1.0&q=80&w=1080",
+      "imageHint": "curly hair",
+      "blurDataURL": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAACCAYAAAB/8SoiAAAAAXNSR0IArs4c6QAAABZJREFUGFdjZGD4z8DAwMDw/x8ABYECYAEA8kMG+4cAAAAASUVORK5CYII="
     }
   ]
 }

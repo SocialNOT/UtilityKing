@@ -96,6 +96,8 @@ export default function BlogPreview({ id }: BlogPreviewProps) {
                         alt={post.image.description}
                         width={600}
                         height={338}
+                        placeholder="blur"
+                        blurDataURL={post.image.blurDataURL}
                         data-ai-hint={post.image.imageHint}
                         className="h-full w-full object-cover"
                         />

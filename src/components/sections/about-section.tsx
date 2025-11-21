@@ -81,6 +81,8 @@ export default function AboutSection({ id }: AboutSectionProps) {
                         alt={image.description}
                         width={600}
                         height={400}
+                        placeholder="blur"
+                        blurDataURL={image.blurDataURL}
                         data-ai-hint={image.imageHint}
                         className="object-cover aspect-[3/2]"
                     />

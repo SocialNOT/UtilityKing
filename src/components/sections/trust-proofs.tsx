@@ -1,25 +1,11 @@
 "use client";
 
-import Image, { type StaticImageData } from 'next/image';
+import Image from 'next/image';
 import { Card, CardContent } from '@/components/ui/card';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Star } from 'lucide-react';
 import { motion } from 'framer-motion';
-
-import logoBritishGas from '@/assets/britishgas.jpg';
-import logoCrown from '@/assets/crown.png';
-import logoEdf from '@/assets/edf.jpg';
-import logoGulf from '@/assets/gulf.png';
-// import logoHavenPower from '@/assets/haven-power.png'; // Please rename 'haven power.png' to 'haven-power.png' and uncomment
-import logoNpower from '@/assets/npower.jpg';
-import logoOpus from '@/assets/opus.png';
-// import logoOvo from '@/assets/ovo-energy.jpg'; // Please rename 'ovo energy.jpg' to 'ovo-energy.jpg' and uncomment
-import logoPozitive from '@/assets/pozitive.png';
-// import logoScottishPower from '@/assets/scottish-power.jpg'; // Please rename 'scottish power.jpg' to 'scottish-power.jpg' and uncomment
-import logoSse from '@/assets/sse.jpg';
-import logoYue from '@/assets/yue.jpg';
-
 
 type TrustProofsProps = {
   id: string;
@@ -46,19 +32,16 @@ const testimonials = [
   }
 ];
 
-const partners: { name: string; logo: StaticImageData }[] = [
-    { name: 'British Gas', logo: logoBritishGas },
-    { name: 'Crown Gas & Power', logo: logoCrown },
-    { name: 'EDF Energy', logo: logoEdf },
-    { name: 'Gulf Gas & Power', logo: logoGulf },
-    // { name: 'Haven Power', logo: logoHavenPower }, // Uncomment after renaming file
-    { name: 'npower', logo: logoNpower },
-    { name: 'Opus Energy', logo: logoOpus },
-    // { name: 'OVO Energy', logo: logoOvo }, // Uncomment after renaming file
-    { name: 'Pozitive Energy', logo: logoPozitive },
-    // { name: 'Scottish Power', logo: logoScottishPower }, // Uncomment after renaming file
-    { name: 'SSE', logo: logoSse },
-    { name: 'Yü Energy', logo: logoYue },
+const partners: { name: string; logo: string; width: number; }[] = [
+    { name: 'British Gas', logo: '/logos/britishgas.jpg', width: 120 },
+    { name: 'Crown Gas & Power', logo: '/logos/crown.png', width: 130 },
+    { name: 'EDF Energy', logo: '/logos/edf.jpg', width: 80 },
+    { name: 'Gulf Gas & Power', logo: '/logos/gulf.png', width: 140 },
+    { name: 'npower', logo: '/logos/npower.jpg', width: 110 },
+    { name: 'Opus Energy', logo: '/logos/opus.png', width: 120 },
+    { name: 'Pozitive Energy', logo: '/logos/pozitive.png', width: 100 },
+    { name: 'SSE', logo: '/logos/sse.jpg', width: 90 },
+    { name: 'Yü Energy', logo: '/logos/yue.jpg', width: 80 },
 ];
 
 const containerVariants = {
@@ -138,7 +121,11 @@ const TestimonialCard = ({ testimonial }: { testimonial: typeof testimonials[0] 
                  variants={{ hover: { scale: 1.1 } }}
               >
                 <Avatar>
-                  <AvatarImage src={testimonial.avatar.imageUrl} alt={testimonial.name} data-ai-hint={testimonial.avatar.imageHint} />
+                  <AvatarImage 
+                    src={testimonial.avatar.imageUrl} 
+                    alt={testimonial.name} 
+                    data-ai-hint={testimonial.avatar.imageHint}
+                  />
                   <AvatarFallback>{testimonial.name.charAt(0)}</AvatarFallback>
                 </Avatar>
               </motion.div>
@@ -209,7 +196,7 @@ export default function TrustProofs({ id }: TrustProofsProps) {
                   <Image
                     src={partner.logo}
                     alt={partner.name}
-                    width={partner.logo.width}
+                    width={partner.width}
                     height={48}
                     className="object-contain h-12 w-auto opacity-70 hover:opacity-100 transition-opacity"
                   />
