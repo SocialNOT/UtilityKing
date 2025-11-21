@@ -209,6 +209,7 @@ export default function TrustProofs({ id }: TrustProofsProps) {
                   <Image
                     src={partner.logo}
                     alt={partner.name}
+                    width={partner.logo.width}
                     height={48}
                     className="object-contain h-12 w-auto opacity-70 hover:opacity-100 transition-opacity"
                   />
