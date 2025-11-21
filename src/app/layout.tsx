@@ -1,4 +1,7 @@
 
+'use client';
+
+import { useEffect } from 'react';
 import type { Metadata } from 'next';
 import './globals.css';
 import '@/styles/theme-solar-neon.css';
@@ -13,10 +16,52 @@ import { SpeedInsights } from "@vercel/speed-insights/next"
 import { Analytics } from '@vercel/analytics/react';
 import { FirebaseClientProvider } from '@/firebase';
 
-export const metadata: Metadata = {
+// Metadata is defined here for reference but will not be exported from a client component.
+// Next.js will use metadata from the nearest server component parent.
+const metadata: Metadata = {
   title: 'UtilityKing',
   description: 'AI-powered utility comparisons to help you save.',
 };
+
+function VapiWidgetLoader() {
+  useEffect(() => {
+    // Delay the widget creation to ensure it doesn't block initial render
+    const timer = setTimeout(() => {
+      if (document.querySelector('vapi-widget')) return;
+
+      const widget = document.createElement('vapi-widget');
+      widget.setAttribute('public-key', '48b6f337-a89e-4f1c-acd5-4498466d44d1');
+      widget.setAttribute('assistant-id', '7bec6ee3-bfbe-45e6-aa21-95a3f32c78ee');
+      widget.setAttribute('mode', 'voice');
+      widget.setAttribute('theme', 'light');
+      widget.setAttribute('base-bg-color', '#ffffff');
+      widget.setAttribute('accent-color', '#2bff00');
+      widget.setAttribute('cta-button-color', '#ffffff');
+      widget.setAttribute('cta-button-text-color', '#000000');
+      widget.setAttribute('border-radius', 'large');
+      widget.setAttribute('size', 'compact');
+      widget.setAttribute('position', 'bottom-right');
+      widget.setAttribute('title', 'Slash Bills with UKi');
+      widget.setAttribute('start-button-text', 'Start');
+      widget.setAttribute('end-button-text', 'End Call');
+      widget.setAttribute('cta-subtitle', 'Smart. Fast. Fair. Yours.');
+      widget.setAttribute('chat-first-message', 'Hey, How can I help you today?');
+      widget.setAttribute('chat-placeholder', 'Type your message...');
+      widget.setAttribute('voice-show-transcript', 'true');
+      widget.setAttribute('consent-required', 'true');
+      widget.setAttribute('consent-title', 'Terms and conditions');
+      widget.setAttribute('consent-content', "By clicking 'Agree,' and each time I interact with this AI agent, I consent to the recording, storage, and sharing of my communications with third-party service providers, and as otherwise described in our Terms of Service.");
+      widget.setAttribute('consent-storage-key', 'vapi_widget_consent');
+
+      document.body.appendChild(widget);
+    }, 2000); // 2-second delay
+
+    return () => clearTimeout(timer);
+  }, []);
+
+  return null; // This component doesn't render anything itself
+}
+
 
 export default function RootLayout({
   children,
@@ -26,6 +71,8 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
+        <title>UtilityKing</title>
+        <meta name="description" content="AI-powered utility comparisons to help you save." />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <noscript>
@@ -48,31 +95,7 @@ export default function RootLayout({
           </ThemeProvider>
         </FirebaseClientProvider>
         
-        {/* @ts-ignore */}
-        <vapi-widget
-          public-key="48b6f337-a89e-4f1c-acd5-4498466d44d1"
-          assistant-id="7bec6ee3-bfbe-45e6-aa21-95a3f32c78ee"
-          mode="voice"
-          theme="light"
-          base-bg-color="#ffffff"
-          accent-color="#2bff00"
-          cta-button-color="#ffffff"
-          cta-button-text-color="#000000"
-          border-radius="large"
-          size="compact"
-          position="bottom-right"
-          title="Slash Bills with UKi"
-          start-button-text="Start"
-          end-button-text="End Call"
-          cta-subtitle="Smart. Fast. Fair. Yours."
-          chat-first-message="Hey, How can I help you today?"
-          chat-placeholder="Type your message..."
-          voice-show-transcript="true"
-          consent-required="true"
-          consent-title="Terms and conditions"
-          consent-content="By clicking 'Agree,' and each time I interact with this AI agent, I consent to the recording, storage, and sharing of my communications with third-party service providers, and as otherwise described in our Terms of Service."
-          consent-storage-key="vapi_widget_consent"
-        ></vapi-widget>
+        <VapiWidgetLoader />
         <Script src="https://unpkg.com/@vapi-ai/client-sdk-react/dist/embed/widget.umd.js" async defer />
         <SpeedInsights />
         <Analytics />
