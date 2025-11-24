@@ -12,11 +12,7 @@ import { ThemeProvider } from '@/components/shared/theme-provider';
 import { SpeedInsights } from "@vercel/speed-insights/next"
 import { Analytics } from '@vercel/analytics/react';
 import { FirebaseClientProvider } from '@/firebase';
-<<<<<<< HEAD
-import StickyCTAFooter from '@/components/shared/sticky-cta-footer';
-=======
 import StickyComparisonFooter from '@/components/shared/sticky-comparison-footer';
->>>>>>> e825bd6 (i want to create  a sticky footer banner that will lead the visitor to t)
 
 // Metadata is defined here for reference but will not be exported from a client component.
 // Next.js will use metadata from the nearest server component parent.
@@ -96,17 +92,10 @@ export default function RootLayout({
             disableTransitionOnChange
           >
             <ScrollProgressBar />
-<<<<<<< HEAD
-            <div className="pb-28">
-              {children}
-            </div>
-=======
             {children}
             <StickyComparisonFooter />
->>>>>>> e825bd6 (i want to create  a sticky footer banner that will lead the visitor to t)
             <ScrollToTop />
             <Toaster />
-            <StickyCTAFooter heroCtaId="hero-cta" />
           </ThemeProvider>
         </FirebaseClientProvider>
         
