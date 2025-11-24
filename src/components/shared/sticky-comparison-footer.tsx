@@ -64,7 +64,7 @@ export default function StickyComparisonFooter() {
         >
           <div className="bg-background/80 backdrop-blur-lg border-t border-border shadow-[0_-4px_20px_rgba(0,0,0,0.05)] dark:shadow-[0_-4px_20px_rgba(0,0,0,0.2)]">
             <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-3">
-              <div className="flex items-center justify-center sm:justify-between gap-4">
+              <div className="flex items-center justify-center gap-4">
                 
                 <div className="hidden sm:flex items-center gap-3">
                    <div className="flex-shrink-0 h-10 w-10 rounded-lg bg-primary/10 flex items-center justify-center">
